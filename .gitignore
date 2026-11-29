@@ -1,0 +1,15 @@
+# Herramientas locales
+.claude/
+
+# Fotos originales del brochure (respaldo pesado, no necesarias para el sitio)
+assets/
+
+# Temporales
+_*.png
+_*.html
+drive_src/
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini

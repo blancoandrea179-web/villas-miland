@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Villas Miland · San Benito Beach — Tómate el descanso que mereces</title>
+<meta name="description" content="Villas Miland, San Benito Beach. A pocos pasos de la playa: alberca al aire libre, jardín, villas con aire acondicionado, cocina completa y Wi-Fi. Reserva directo por WhatsApp." />
+<meta name="theme-color" content="#0E8C7D" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Villas Miland · San Benito Beach" />
+<meta property="og:description" content="Tómate el descanso que mereces. Villas frente al mar en San Benito, Yucatán. Alberca, jardín y todas las comodidades." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="img/hero.jpg" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B4%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-mark">
+    <svg viewBox="0 0 120 120" class="logo-mark" width="70" height="70" aria-hidden="true"><use href="#vm-emblem"/></svg>
+    <span class="preloader-name">VILLAS MILAND</span>
+    <span class="preloader-bar"><i></i></span>
+  </div>
+</div>
+
+<!-- ===== SVG DEFS (logo emblem) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="vm-emblem" viewBox="0 0 120 120">
+      <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <!-- sun / arc -->
+        <path d="M24 60a36 36 0 0 1 72 0" />
+        <!-- palm trunk -->
+        <path d="M60 60c-2 -9 -5 -16 -9 -22" stroke-width="3" />
+        <!-- palm fronds -->
+        <path d="M51 38c-9 -6 -20 -7 -29 -2" />
+        <path d="M51 38c-5 -10 -14 -17 -24 -19" />
+        <path d="M51 38c3 -11 11 -19 21 -23" />
+        <path d="M51 38c9 -5 20 -5 30 0" />
+        <path d="M51 38c6 -8 15 -13 25 -14" />
+        <!-- coconuts -->
+        <circle cx="53" cy="43" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="47" cy="45" r="1.6" fill="currentColor" stroke="none"/>
+        <!-- waves -->
+        <path d="M30 74c4 0 4 4 8 4s4 -4 8 -4 4 4 8 4 4 -4 8 -4 4 4 8 4 4 -4 8 -4 4 4 8 4" stroke-width="3"/>
+        <path d="M34 84c4 0 4 4 8 4s4 -4 8 -4 4 4 8 4 4 -4 8 -4 4 4 8 4 4 -4 8 -4" stroke-width="3"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===== NAVBAR ===== -->
+<header id="navbar">
+  <div class="nav-inner container">
+    <a href="#inicio" class="brand" aria-label="Villas Miland inicio">
+      <svg viewBox="0 0 120 120" class="logo-mark" width="40" height="40" aria-hidden="true"><use href="#vm-emblem"/></svg>
+      <span class="brand-text">
+        <strong>VILLAS MILAND</strong>
+        <small>SAN BENITO BEACH</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#villas">Villas</a>
+      <a href="#amenidades">Amenidades</a>
+      <a href="#precios">Precios</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#reservar" class="nav-cta">Reservar</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="inicio" class="hero">
+  <div class="hero-bg" style="background-image:url('img/hero.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <svg viewBox="0 0 120 120" class="logo-mark hero-logo reveal" width="86" height="86" aria-hidden="true"><use href="#vm-emblem"/></svg>
+    <h1 class="hero-title reveal">VILLAS MILAND</h1>
+    <p class="hero-sub reveal">SAN BENITO BEACH</p>
+    <div class="hero-divider reveal"><span></span>✦<span></span></div>
+    <p class="hero-tagline reveal">Tómate el descanso que mereces.</p>
+    <p class="hero-desc reveal">A pocos pasos de la playa de San Benito · Alberca al aire libre · Jardín · Aire acondicionado · Wi‑Fi</p>
+    <div class="hero-actions reveal">
+      <a href="#reservar" class="btn btn-primary"><svg class="ico-wa" viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg> Reservar por WhatsApp</a>
+      <a href="#villas" class="btn btn-ghost">Ver las villas</a>
+    </div>
+  </div>
+  <a href="#experiencia" class="hero-scroll" aria-label="Desplázate hacia abajo"><span></span></a>
+</section>
+
+<!-- WhatsApp icon def -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="wa-ico" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.8 6.4L4 29l7-1.8c1.8 1 3.9 1.5 6 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A9.6 9.6 0 0 1 6.3 15C6.3 9.6 10.6 5.3 16 5.3S25.7 9.6 25.7 15 21.4 24.7 16 24.7zm5.4-7.2c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a7.9 7.9 0 0 1-2.3-1.4 8.7 8.7 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.5-.5c.1-.2.2-.3.3-.5a.6.6 0 0 0 0-.5c-.1-.1-.7-1.6-.9-2.2s-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.2 4.2 0 0 0 1.9.1c.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.3z"/></symbol>
+</defs></svg>
+
+<!-- ===== EXPERIENCIA / INTRO ===== -->
+<section id="experiencia" class="experience section">
+  <div class="container exp-grid">
+    <div class="exp-text reveal">
+      <span class="eyebrow">Tu refugio frente al mar</span>
+      <h2>Un paraíso tranquilo en <em>San Benito</em></h2>
+      <p>Villas Miland te recibe a pocos pasos de la playa de San Benito, Yucatán. Un espacio pensado para desconectarte: alberca al aire libre, jardines tropicales y villas totalmente equipadas con aire acondicionado y Wi‑Fi.</p>
+      <p>Llega, relájate y disfruta. Nosotros ya preparamos todo para que lo único que tengas que traer sean tus ganas de descansar… <strong>y tus alimentos.</strong></p>
+      <div class="exp-rating">
+        <span class="stars" aria-label="5 estrellas">★★★★★</span>
+        <span>Experiencia de hospedaje premium</span>
+      </div>
+      <a href="#reservar" class="btn btn-primary sm"><svg class="ico-wa" viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg> Quiero reservar</a>
+    </div>
+    <div class="exp-media">
+      <figure class="reveal" data-delay="0"><img src="img/pool-2.jpg" alt="Alberca al aire libre de Villas Miland rodeada de palmeras" loading="lazy"></figure>
+      <figure class="reveal" data-delay="120"><img src="img/common-1.jpg" alt="Área común con camastros junto a la alberca" loading="lazy"></figure>
+    </div>
+  </div>
+
+  <!-- quick highlights -->
+  <div class="container highlights">
+    <div class="hl reveal"><span class="hl-ico">🏖️</span><strong>A pasos de la playa</strong><small>Playa de San Benito</small></div>
+    <div class="hl reveal" data-delay="80"><span class="hl-ico">🏊</span><strong>Alberca & jardín</strong><small>Al aire libre</small></div>
+    <div class="hl reveal" data-delay="160"><span class="hl-ico">❄️</span><strong>Aire acondicionado</strong><small>En todas las villas</small></div>
+    <div class="hl reveal" data-delay="240"><span class="hl-ico">📶</span><strong>Wi‑Fi ilimitado</strong><small>Alta velocidad</small></div>
+  </div>
+
+  <!-- reseñas / testimonios -->
+  <div class="container reviews">
+    <div class="reviews-head reveal">
+      <span class="eyebrow center">Lo que dicen nuestros huéspedes</span>
+      <h3>Opiniones reales en Google</h3>
+      <div class="reviews-rating">
+        <span class="stars">★★★★★</span>
+        <span>5.0 · Calificación de huéspedes verificados</span>
+      </div>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid"><!-- JS inyecta las reseñas --></div>
+    <div class="reviews-cta reveal">
+      <a href="https://maps.app.goo.gl/VZu1bD9qiThQbgrr9" target="_blank" rel="noopener" class="btn btn-outline sm">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+        Ver todas las opiniones en Google ↗
+      </a>
+      <p class="reviews-note">Compruébalo tú mismo: lee las reseñas de otros huéspedes directamente en nuestra ficha de Google.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VILLAS ===== -->
+<section id="villas" class="villas section">
+  <div class="container section-head">
+    <span class="eyebrow center">Nuestros espacios</span>
+    <h2 class="center">Elige tu villa</h2>
+    <p class="section-lead center">Tres villas independientes, cada una totalmente amueblada y equipada. Precio por villa, por noche — perfectas para familias y grupos de amigos.</p>
+  </div>
+
+  <div class="container villa-list" id="villaList"><!-- JS injects villa cards --></div>
+</section>
+
+<!-- ===== AMENIDADES ===== -->
+<section id="amenidades" class="amenities section">
+  <div class="container section-head">
+    <span class="eyebrow center">Todo incluido</span>
+    <h2 class="center">Amenidades</h2>
+    <p class="section-lead center">Disfruta de las áreas comunes y de una villa lista para vivir desde el primer minuto.</p>
+  </div>
+
+  <div class="container amen-cols">
+    <div class="amen-card reveal">
+      <h3><span class="amen-badge">En general</span>Áreas comunes</h3>
+      <ul class="amen-grid" id="amenGeneral"></ul>
+    </div>
+    <div class="amen-card feature reveal" data-delay="120">
+      <h3><span class="amen-badge light">Por villa</span>Dentro de tu villa</h3>
+      <ul class="amen-grid" id="amenVilla"></ul>
+      <p class="amen-note">🧺 Toallas, papel higiénico, shampoo, jabón, gas y luz incluidos. <strong>Solo necesitas llevar tus alimentos.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERÍA ===== -->
+<section id="galeria" class="gallery section">
+  <div class="container section-head">
+    <span class="eyebrow center">Galería</span>
+    <h2 class="center">Déjate enamorar</h2>
+    <p class="section-lead center">Un vistazo a las villas y sus áreas comunes. Toca cualquier foto para verla en grande.</p>
+  </div>
+  <div class="marquee" id="galleryGrid"></div>
+</section>
+
+<!-- ===== PRECIOS ===== -->
+<section id="precios" class="pricing section">
+  <div class="container section-head">
+    <span class="eyebrow center">Tarifas</span>
+    <h2 class="center">Precios por temporada</h2>
+    <p class="section-lead center">Precio por villa, por noche. Reserva directo con nosotras y aparta tu fecha.</p>
+  </div>
+  <div class="container price-cards">
+    <div class="price-card reveal">
+      <span class="price-tag">Temporada baja</span>
+      <div class="price-amount"><sup>$</sup>2,800<span>/ noche</span></div>
+      <p>por villa</p>
+      <ul>
+        <li>✓ Villa completa para ti</li>
+        <li>✓ Acceso a todas las amenidades</li>
+        <li>✓ Alberca y áreas comunes</li>
+      </ul>
+      <a href="#reservar" class="btn btn-outline">Reservar</a>
+    </div>
+    <div class="price-card popular reveal" data-delay="120">
+      <span class="ribbon">Más solicitada</span>
+      <span class="price-tag">Temporada alta</span>
+      <div class="price-amount"><sup>$</sup>3,000<span>/ noche</span></div>
+      <p>por villa</p>
+      <ul>
+        <li>✓ Villa completa para ti</li>
+        <li>✓ Acceso a todas las amenidades</li>
+        <li>✓ Alberca y áreas comunes</li>
+      </ul>
+      <a href="#reservar" class="btn btn-primary"><svg class="ico-wa" viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg> Reservar</a>
+    </div>
+  </div>
+  <p class="price-foot container">Los precios pueden variar en fechas especiales. Confirma disponibilidad por WhatsApp.</p>
+</section>
+
+<!-- ===== RESTRICCIONES + CERCANOS ===== -->
+<section class="info section">
+  <div class="container info-grid">
+    <div class="info-card reveal">
+      <h3>📋 Reglas de la casa</h3>
+      <ul class="rules" id="rulesList"></ul>
+    </div>
+    <div class="info-card reveal" data-delay="120">
+      <h3>📍 Cerca de ti</h3>
+      <ul class="nearby" id="nearbyList"></ul>
+      <p class="info-note">Progreso, con su malecón, restaurantes y vida de playa, está a solo 20 minutos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== UBICACIÓN ===== -->
+<section id="ubicacion" class="location section">
+  <div class="container section-head">
+    <span class="eyebrow center">Cómo llegar</span>
+    <h2 class="center">Ubicación</h2>
+    <p class="section-lead center">Playa de San Benito, Yucatán. A 20 minutos de Progreso.</p>
+  </div>
+  <div class="container map-wrap reveal">
+    <iframe
+      title="Ubicación Villas Miland — San Benito, Yucatán"
+      src="https://www.google.com/maps?q=21.3224358,-89.4385142&z=16&output=embed"
+      loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <a class="map-btn" href="https://maps.app.goo.gl/VZu1bD9qiThQbgrr9" target="_blank" rel="noopener">Cómo llegar · Abrir en Google Maps ↗</a>
+  </div>
+</section>
+
+<!-- ===== RESERVAR ===== -->
+<section id="reservar" class="booking section">
+  <div class="booking-bg" style="background-image:url('img/contact-bg.jpg')"></div>
+  <div class="booking-overlay"></div>
+  <div class="container booking-inner">
+    <div class="booking-head reveal">
+      <span class="script-title">Contáctanos</span>
+      <h2>Reserva tu estancia</h2>
+      <p>Arma tu solicitud y envíala directo por WhatsApp a una de nuestras anfitrionas. Te confirmamos disponibilidad al instante.</p>
+    </div>
+
+    <div class="booking-grid">
+      <!-- Form -->
+      <form class="booking-form reveal" id="bookingForm" novalidate>
+        <div class="field">
+          <label for="f-villa">Villa</label>
+          <select id="f-villa" name="villa">
+            <option value="Cualquier villa disponible">Cualquier villa disponible</option>
+            <option value="Villa 1 (2 habitaciones + alberca privada)">Villa 1 — 2 habitaciones + alberca privada</option>
+            <option value="Villa 2 (2 habitaciones)">Villa 2 — 2 habitaciones</option>
+            <option value="Villa 3 (1 habitación + alberca privada)">Villa 3 — 1 habitación + alberca privada</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-in">Llegada</label>
+            <input type="date" id="f-in" name="checkin" />
+          </div>
+          <div class="field">
+            <label for="f-out">Salida</label>
+            <input type="date" id="f-out" name="checkout" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-guests">Huéspedes</label>
+            <select id="f-guests" name="guests">
+              <option>1</option><option>2</option><option selected>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-host">Anfitriona</label>
+            <select id="f-host" name="host">
+              <option value="529999474107">Lizzette Rubio</option>
+              <option value="522291600504">Milena Rubio</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-msg">Mensaje (opcional)</label>
+          <textarea id="f-msg" name="message" rows="2" placeholder="¿Alguna petición especial?"></textarea>
+        </div>
+        <p class="booking-summary" id="bookingSummary" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary block">
+          <svg class="ico-wa" viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg>
+          Enviar solicitud por WhatsApp
+        </button>
+      </form>
+
+      <!-- Hosts -->
+      <div class="hosts reveal" data-delay="120">
+        <p class="hosts-lead">O escríbenos directamente:</p>
+        <div class="host-card">
+          <div class="host-avatar">LR</div>
+          <div class="host-info">
+            <span class="host-role">Anfitriona</span>
+            <strong>Lizzette Rubio</strong>
+            <span class="host-phone">999 947 4107</span>
+          </div>
+          <a class="host-wa" href="https://wa.me/529999474107?text=Hola%20Villas%20Miland%2C%20me%20interesa%20reservar." target="_blank" rel="noopener" aria-label="WhatsApp Lizzette">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg>
+          </a>
+        </div>
+        <div class="host-card">
+          <div class="host-avatar">MR</div>
+          <div class="host-info">
+            <span class="host-role">Anfitriona</span>
+            <strong>Milena Rubio</strong>
+            <span class="host-phone">229 160 0504</span>
+          </div>
+          <a class="host-wa" href="https://wa.me/522291600504?text=Hola%20Villas%20Miland%2C%20me%20interesa%20reservar." target="_blank" rel="noopener" aria-label="WhatsApp Milena">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg>
+          </a>
+        </div>
+        <div class="hosts-note">
+          <span>⏱️</span> Respondemos rápido. ¡Aparta tu fecha hoy mismo!
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 0 120 120" class="logo-mark" width="54" height="54" aria-hidden="true"><use href="#vm-emblem"/></svg>
+      <strong>VILLAS MILAND</strong>
+      <small>SAN BENITO BEACH</small>
+      <p class="footer-tag">Tómate el descanso que mereces.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Explora</h4>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#villas">Villas</a>
+        <a href="#amenidades">Amenidades</a>
+        <a href="#precios">Precios</a>
+      </div>
+      <div>
+        <h4>Reserva</h4>
+        <a href="https://wa.me/529999474107" target="_blank" rel="noopener">Lizzette · 999 947 4107</a>
+        <a href="https://wa.me/522291600504" target="_blank" rel="noopener">Milena · 229 160 0504</a>
+        <a href="#ubicacion">Ubicación</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Villas Miland · San Benito Beach</span>
+    <span>Hecho con 🌴 en Yucatán</span>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="fab-wa" href="https://wa.me/529999474107?text=Hola%20Villas%20Miland%2C%20me%20interesa%20reservar." target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa-ico"/></svg>
+  <span class="fab-pulse"></span>
+</a>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Galería de imágenes">
+  <button class="lb-close" id="lbClose" aria-label="Cerrar">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <figure class="lb-stage"><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
