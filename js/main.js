@@ -26,11 +26,11 @@
   /* ---------- DATA ---------- */
   const villas = [
     {
-      id: 'Villa 1 (2 habitaciones + alberca privada)',
+      id: 'Villa 1 (2 habitaciones)',
       name: 'Villa 1',
-      rooms: '2 habitaciones · baño en cada una · alberca privada',
-      desc: 'Amplia y luminosa, ideal para familias. Sala-comedor totalmente amueblada, cocina completa, dos recámaras con baño propio y su propia alberca privada.',
-      feats: ['2 recámaras', '2 baños', 'Alberca privada', 'Cocina completa', 'A/C + ventiladores', 'TV'],
+      rooms: '2 habitaciones · baño en cada una',
+      desc: 'Amplia y luminosa, ideal para familias. Sala-comedor totalmente amueblada, cocina completa y dos recámaras con baño propio.',
+      feats: ['2 recámaras', '2 baños', 'Cocina completa', 'A/C + ventiladores', 'TV'],
       imgs: ['v1-09', 'v1-01', 'v1-03', 'v1-04', 'v1-05', 'v1-07', 'v1-08', 'v1-02', 'v1-06', 'v1-10'],
     },
     {
@@ -58,7 +58,7 @@
     'Ventiladores', 'Regaderas con agua caliente', 'TV', 'Sala-comedor amueblada', 'Gas y luz incluidos',
   ];
   const rules = [
-    ['🐾', 'Sí se aceptan mascotas (con previo aviso)'],
+    ['🐾', 'Sí se aceptan mascotas (con previo aviso y costo extra)'],
     ['🚭', 'No fumar dentro de las villas'],
     ['🏊', 'Alberca disponible hasta las 10:00 p.m.'],
     ['🔇', 'Sin música altisonante'],
@@ -204,7 +204,7 @@
       </div>
       <div class="villa-body">
         <h3>${v.name}</h3>
-        <span class="villa-rooms">🛏️ ${v.rooms}</span>
+        <span class="villa-rooms">${v.rooms}</span>
         <p>${v.desc}</p>
         <div class="villa-feat">${v.feats.map((f) => `<span>${f}</span>`).join('')}</div>
         <div class="villa-actions">

@@ -310,6 +310,10 @@ section{ position:relative; }
 .price-card ul{ list-style:none; margin:0 0 26px; padding:0; display:grid; gap:10px; text-align:left; font-size:.92rem; }
 .price-card ul li{ padding-bottom:10px; border-bottom:1px solid rgba(0,0,0,.07); }
 .price-card.popular ul li{ border-color:rgba(255,255,255,.18); }
+.cleaning-fee{ display:flex; flex-direction:column; align-items:center; gap:4px; max-width:540px; margin:34px auto 0; padding:26px 32px; background:#fff; border:1px solid #e7dfd0; border-top:4px solid var(--teal-dark); border-radius:var(--radius-sm); box-shadow:var(--shadow-sm); text-align:center; }
+.cleaning-fee-label{ font-size:1rem; font-weight:800; color:var(--teal-deep); }
+.cleaning-fee-amount{ font-family:var(--serif); font-size:2.4rem; font-weight:700; line-height:1.1; color:var(--teal-deep); }
+.cleaning-fee-note{ color:var(--muted); font-size:.9rem; margin-top:4px; }
 .price-foot{ text-align:center; color:var(--muted); font-size:.85rem; margin-top:26px; }
 
 /* ===================================================================
