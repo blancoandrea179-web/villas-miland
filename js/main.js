@@ -348,6 +348,43 @@
     window.open(waLink(phone, villa, extra), '_blank', 'noopener');
   });
 
+  /* ---------- APARTAR / DEPÓSITO ---------- */
+  // Mensaje de WhatsApp para enviar el comprobante del depósito
+  const depositWa = $('#depositWa');
+  if (depositWa) {
+    const depositHost = '522291600504'; // Milena — titular de la cuenta del depósito
+    const msg = 'Hola Villas Miland, acabo de hacer mi depósito de $1,500 MXN para apartar mi reservación. Les envío mi comprobante de transferencia. 📎';
+    depositWa.href = `https://wa.me/${depositHost}?text=${encodeURIComponent(msg)}`;
+  }
+
+  // Copiar la CLABE con un toque
+  const copyBtn = $('#copyClabe');
+  const clabeEl = $('#clabeValue');
+  if (copyBtn && clabeEl) {
+    copyBtn.addEventListener('click', async () => {
+      const clabe = clabeEl.textContent.replace(/\s+/g, '');
+      try {
+        await navigator.clipboard.writeText(clabe);
+      } catch (_) {
+        // Fallback para navegadores sin API de portapapeles
+        const ta = document.createElement('textarea');
+        ta.value = clabe; ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (__) {}
+        document.body.removeChild(ta);
+      }
+      const original = copyBtn.textContent;
+      copyBtn.textContent = '¡Copiada!';
+      copyBtn.classList.add('copied');
+      clearTimeout(copyBtn._t);
+      copyBtn._t = setTimeout(() => {
+        copyBtn.textContent = original;
+        copyBtn.classList.remove('copied');
+      }, 2000);
+    });
+  }
+
   /* ---------- REVEAL ON SCROLL (IO + bulletproof scroll fallback) ---------- */
   const revealEl = (el) => { const d = el.dataset.delay || 0; setTimeout(() => el.classList.add('in'), d); };
   let io = null;
